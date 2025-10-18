@@ -1,0 +1,24 @@
+{
+  "name": "solymarket",
+  "version": "1.0.0",
+  "description": "Prediction markets platform on Sonic network",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "setup": "hardhat run scripts/setup-testnet.js --network sonic-testnet",
+    "deploy": "hardhat run scripts/deploy-testnet.js --network sonic-testnet",
+    "deploy:testnet": "hardhat run scripts/deploy-testnet.js --network sonic-testnet",
+    "deploy:mainnet": "hardhat run scripts/deploy.js --network sonic-mainnet",
+    "verify": "hardhat verify --network sonic-testnet"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "dotenv": "^16.3.1"
+  }
+}
+
